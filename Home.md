@@ -2,9 +2,46 @@
 
 The following is a list of permission nodes that are checked in the plugin, and their function:
 
+<table>
+    <tr>
+        <td><b>Parent Permission</b></td>
+        <td><b>Default</b></td>
+        <td><b>Description</b></td>
+        <td><b>Child Permissions</b></td>
+    </tr>
+    <tr>
+        <td><h4>discordsrv.player</h4></td>
+        <td>true</td>
+        <td>parent permission of player-related functions of DiscordSRV</td>
+        <td>
+            <div>discordsrv.chat</div>
+            <div>discordsrv.help</div>
+            <div>discordsrv.link</div>
+            <div>discordsrv.linked</div>
+            <div>discordsrv.discord</div>
+        </td>
+    </tr>
+    <tr>
+        <td><h4>discordsrv.admin</h4></td>
+        <td>op</td>
+        <td>parent permission of admin-related functions of DiscordSRV</td>
+        <td>
+            <div>discordsrv.player</div>
+            <div>discordsrv.updatenotification</div>
+            <div>discordsrv.bcast</div>
+            <div>discordsrv.setpicture</div>
+            <div>discordsrv.reload</div>
+            <div>discordsrv.debug</div>
+            <div>discordsrv.linked.others</div>
+            <div>discordsrv.unlink</div>
+            <div>discordsrv.unlink.others</div>
+        </td>
+    </tr>
+</table>
+
 Node | Function
 --- | ---
-[](#channel) `carbonchat.channel` | Switching to channels
+`carbonchat.channel` | Switching to channels
 `carbonchat.channel.others` | Sets other player's selected channel
 `carbonchat.setcolor.channelname` | Sets the user's color for the given channel
 `carbonchat.reload` | Reloads config
